@@ -1,0 +1,1 @@
+# Python Crash Course, chapter 2: variables and simple data types
