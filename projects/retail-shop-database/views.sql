@@ -39,18 +39,19 @@ FROM products p
 INNER JOIN categories c ON p.category_id = c.category_id;
 
 
--- View 3: Employee sales performance
-CREATE VIEW employee_performance AS
+-- View 3: Employee sales performance (completed orders)
+CREATE OR REPLACE VIEW employee_performance AS
 SELECT 
     e.employee_id,
     e.first_name,
     e.last_name,
     e.position,
-    COUNT(o.order_id) AS orders_processed,
+    COUNT(DISTINCT o.order_id) AS orders_processed,
     SUM(oi.quantity * oi.unit_price) AS total_sales
 FROM employees e
 INNER JOIN orders o ON e.employee_id = o.employee_id
 INNER JOIN order_items oi ON o.order_id = oi.order_id
+WHERE o.status = 'Completed'
 GROUP BY e.employee_id, e.first_name, e.last_name, e.position;
 
 

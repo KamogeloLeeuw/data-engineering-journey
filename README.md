@@ -1,32 +1,26 @@
 # Data Engineering Journey
 
-My self-directed learning log as I work toward a junior data analyst, 
-BI developer, or junior data engineer role. Based in Pretoria, South Africa.
+I'm rebuilding my data skills from the ground up, one project at a time,
+working towards a junior data analyst or BI developer role.
 
-## What's in this repo
+## Projects
+- [Retail Shop Database](projects/retail-shop-database): six-table PostgreSQL database with 18 business queries, views, indexes and an ERD
 
-| File | Topic |
-|------|-------|
-| `week1-queries.sql` | SQL basics — SELECT, WHERE, ORDER BY, calculated columns |
-| `week2-queries.sql` | GROUP BY, aggregate functions, HAVING |
-| `week3-queries.sql` | JOINS — INNER, LEFT, RIGHT, foreign keys, multi-table joins |
-| `env_test.py` | Environment variables and .env file handling with python-dotenv |
-| `hello.py` | First Python script |
-| `log.md` | Daily learning log |
+## Practice
+- [SQL](practice/sql): basics through window functions and query performance
+- [Python](practice/python): restarted December 2026
+- [Journal](journal): what I worked on and where I got stuck
 
-## Tech stack
+## Repository layout
+| Folder | What's in it |
+|--------|--------------|
+| `projects/` | Finished and in-progress projects, each with its own README |
+| `practice/sql/` | SQL exercises |
+| `practice/python/` | Python exercises |
+| `journal/` | Daily log and weekly reviews |
 
-- PostgreSQL
-- Python
-- Git & GitHub
-- VS Code
+## Tools
+PostgreSQL, pgAdmin, Python, Git and GitHub, VS Code
 
-## Current focus
-
-Week 3 of Month 1 — JOINS and relational database design.
-
-## Goals
-
-- Complete a 6-month roadmap toward an entry-level data role
-- Build SQL, Python, Power BI, and Azure skills to industry standard
-- Land a junior data analyst, BI developer, or junior data engineer role by end of 2026
+## Contact
+[LinkedIn](https://www.linkedin.com/in/kamogelo-leeuw-8009b2422)
