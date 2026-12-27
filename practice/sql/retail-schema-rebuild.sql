@@ -9,7 +9,7 @@ CREATE TABLE products (
     product_name VARCHAR(255) NOT NULL,
     category_id INT NOT NULL REFERENCES categories(category_id),
     price NUMERIC(10,2) NOT NULL CHECK (price >= 0),
-    stock_level INT NOT NULL DEFAULT 0 CHECK (stock_level >= 0)
+    stock_quantity INT NOT NULL DEFAULT 0 CHECK (stock_quantity >= 0)
 );
 
 CREATE TABLE customers (

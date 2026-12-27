@@ -6,7 +6,7 @@ SELECT setseed(0.42);
 INSERT INTO categories (category_name) VALUES
 ('Stationery'), ('Food'), ('Clothing'), ('Home'), ('Electronics');
 
-INSERT INTO products (product_name, category_id, price, stock_level) VALUES
+INSERT INTO products (product_name, category_id, price, stock_quantity) VALUES
 ('Pens 10 Pack', 1, 39.99, 500), ('A4 Paper Ream', 1, 79.99, 300),
 ('Rooibos Tea', 2, 89.99, 200), ('Coffee 500g', 2, 129.99, 150),
 ('T-Shirt', 3, 299.99, 100), ('Jeans', 3, 549.99, 80),
