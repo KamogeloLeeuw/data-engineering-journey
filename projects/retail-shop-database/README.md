@@ -14,6 +14,14 @@ These results come from generated practice data for 2026, using completed orders
 
 **What I'd do:** I'd order more laptops now, because the shop sells about 7 a month and the current stock of 15 would last only about 2 months.
 
+### Which month earned the most?
+
+**Answer:** April earned the most (R290 698,03) and December the least (R128 118,79).
+
+**Why it matters:** April sold 12 laptops and 16 smartphones, compared with 3 and 12 in December. These two products explain about R137 000 of the R163 000 gap.
+
+**What I'd do:** I'd check laptop and smartphone stock and sales every month, and promote smartphones so the shop relies less on laptops alone.
+
 ## Entity Relationship Diagram
 
 ![Entity Relationship Diagram](ERD.png)
