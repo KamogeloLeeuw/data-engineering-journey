@@ -215,3 +215,13 @@ SELECT status, COUNT(*) AS total_orders,
 FROM orders
 GROUP BY status;
 
+
+-- 19. Revenue per product (completed orders)
+SELECT  product_name,
+	SUM(oi.quantity * oi.unit_price) AS revenue
+FROM orders o
+INNER JOIN order_items oi ON o.order_id = oi.order_id 
+INNER JOIN products p ON p.product_id = oi.product_id 
+WHERE o.status = 'Completed'
+GROUP BY product_name
+ORDER BY revenue DESC;
