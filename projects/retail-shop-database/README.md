@@ -26,6 +26,10 @@ These results come from generated practice data for 2026, using completed orders
 
 ![Entity Relationship Diagram](ERD.png)
 
+## Dat model
+
+![Power BI model view](images/model-view.png)
+
 ## Database Structure
 
 | Table | Description |
